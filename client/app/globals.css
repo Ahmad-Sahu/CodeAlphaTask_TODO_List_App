@@ -1,0 +1,53 @@
+/*@tailwind base;
+@tailwind components;
+@tailwind utilities;*/
+
+h1{
+  background-color: black;
+  color: white;
+  padding: 2%;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+}
+
+input{
+  font-size: 15px;
+  border-color: zinc-800;
+  border: 3px solid;
+  border-radius: 5px;
+  margin-left: 18px;
+  padding: 10px 12px;
+}
+
+.Add{
+  background-color: black;
+  color: white;
+  margin-left: 18px;
+  padding: 10px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+div{
+  padding: 2px 10px 5px 10px;
+  
+  background-color: rgb(168, 200, 231);
+}
+
+.list{
+  
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.Deletebutton{
+  background-color: red;
+  color: white;
+  padding: 10px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 15px;
+}
